@@ -38,6 +38,22 @@ input,select{width:100%;padding:13px;border-radius:4px;border:1px solid #ffffff2
 .reveal{opacity:0;transform:translateY(22px);transition:all .8s ease} .reveal.in{opacity:1;transform:none}
 #slidebox{background:var(--panel);border-left:4px solid var(--gold);padding:26px;border-radius:8px;margin-top:22px;min-height:120px}
 footer{margin-top:70px;border-top:1px solid var(--line);padding:38px 20px;text-align:center;color:var(--mut);font-size:14px}
+
+.btnrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.btn-s{padding:8px 14px;font-size:13px}
+.btn-line{background:transparent;color:var(--gold2);border:1px solid var(--gold)}
+.btn-line:hover{background:#d4af3722}
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:40;background:#0d0a1af5;border-top:1px solid var(--gold);display:flex;justify-content:space-around;padding:8px 4px}
+.dock a{color:var(--gold2);text-decoration:none;font-weight:700;font-size:13px;padding:8px 10px;border:1px solid var(--line);border-radius:999px}
+.dock a.main{background:var(--gold);color:#171106}
+body{padding-bottom:64px}
+.modal{position:fixed;inset:0;background:#000a;display:none;place-items:center;z-index:60}
+.modal.open{display:grid}
+.mbox{background:var(--panel2);border:1px solid var(--gold);border-radius:12px;max-width:520px;width:92%;padding:28px}
+.mbox h3{margin-top:0}
+.quizopt{display:block;width:100%;text-align:left;margin:6px 0}
+.bar{background:#3d2f6e;border-radius:999px;height:18px;margin:5px 0}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--mag));border-radius:999px;transition:width .7s}
+.chip{display:inline-block;border:1px solid var(--gold);color:var(--gold2);border-radius:999px;padding:4px 12px;margin:3px;font-size:13px}
 #topbtn{position:fixed;right:16px;bottom:16px;width:50px;height:50px;border-radius:50%;background:var(--gold);color:#171106;border:0;font-size:20px;cursor:pointer;z-index:30}
 .starcard{background:linear-gradient(135deg,#241a4d,#3a1160);border:1px solid var(--gold);border-radius:12px;padding:26px;text-align:center;cursor:pointer}
 </style></head><body>
@@ -49,7 +65,7 @@ footer{margin-top:70px;border-top:1px solid var(--line);padding:38px 20px;text-a
 <p class="kick">The Official Business Hub</p>
 <h1>Archangel Michelle, <em>Parapsychologist for Jesus Christ</em></h1>
 <p class="sub">Founder of Big Starz Media and the Prince Hall Parapsychological Research Institute. Eight businesses — publishing, fashion, beauty, education, sessions, media, automation and land — run from one house, to one standard: millionaire scale, or it doesn't ship.</p>
-<a class="btn" href="#shop">Shop the Books — $100</a> <a class="btn ghost" href="#invest">Investor Information</a>
+<a class="btn" href="#shop">Shop the Books — $100</a> <a class="btn ghost" href="#invest">Investor Information</a> <a class="btn ghost" href="#services">Book a Session</a> <a class="btn ghost" href="#play">Play — Draw a Star Card</a>
 <div class="cred">
 <div><b data-n="8">0</b><span>Businesses</span></div><div><b data-n="43">0</b><span>Public Works &amp; Spaces</span></div>
 <div><b data-n="2880">0</b><span>Apparel Products</span></div><div><b data-n="1214">0</b><span>Beauty Products</span></div>
@@ -58,29 +74,29 @@ footer{margin-top:70px;border-top:1px solid var(--line);padding:38px 20px;text-a
 
 <section id="businesses"><p class="kick">The Portfolio</p><h2>Eight businesses. One standard.</h2>
 <p class="lede">Every business below is real, operating, and open. Select a door — each one leads to a product, a booking, or a conversation.</p>
-<div class="grid"><article class="bcard"><p class="kick">Record label & media company</p><h3>Big Starz Media</h3><p>Music, artists, publishing and the Parapsychology of Jesus Christ podcast.</p><a class="tlink" href="#join">Visit the label →</a></article>
-<article class="bcard"><p class="kick">Fashion & merchandise</p><h3>Big Starz Apparel</h3><p>2,880 live designs and products in the apparel store.</p><a class="tlink" href="#join">Shop apparel →</a></article>
-<article class="bcard"><p class="kick">Beauty & wellness</p><h3>Da Glow Up Beauty</h3><p>1,214 live beauty products in the Wix store.</p><a class="tlink" href="#join">Shop beauty →</a></article>
-<article class="bcard"><p class="kick">Education</p><h3>Unleash Your Star Academy</h3><p>Star Academy tracks and sermon courses. $40,000 / year program.</p><a class="tlink" href="#join">Explore the Academy →</a></article>
-<article class="bcard"><p class="kick">Sessions & readings</p><h3>Starz Naked Tarot</h3><p>Private spiritual advising and tarot sessions, 250+ sessions given.</p><a class="tlink" href="#join">Book a session →</a></article>
-<article class="bcard"><p class="kick">Research institute</p><h3>Parapsychology of Jesus Christ</h3><p>Books, research and the Prince Hall Parapsychological Research Institute.</p><a class="tlink" href="#join">Read the research →</a></article>
-<article class="bcard"><p class="kick">AI services</p><h3>Q Empire Automation</h3><p>Automation systems for businesses that want their operations run for them.</p><a class="tlink" href="#join">Request a consultation →</a></article>
-<article class="bcard"><p class="kick">Land & development</p><h3>Starz Land CDC</h3><p>Starz Land and the Stars Sanctuary Resort, Mohave County, Arizona.</p><a class="tlink" href="#join">Investor information →</a></article></div></section>
+<div class="grid"><article class="bcard"><p class="kick">Record label & media company</p><h3>Big Starz Media</h3><p>Music, artists, publishing and the Parapsychology of Jesus Christ podcast.</p><a class="tlink" href="#join">Visit the label →</a><div class="btnrow"><a class="btn btn-s" href="https://helloskip.com/b/big-starz-media" target="_blank" rel="noopener">Visit</a><button class="btn btn-line btn-s" onclick="interest(this)">Get Updates</button><button class="btn btn-line btn-s" onclick="sharePage()">Share</button></div></article>
+<article class="bcard"><p class="kick">Fashion & merchandise</p><h3>Big Starz Apparel</h3><p>2,880 live designs and products in the apparel store.</p><a class="tlink" href="#join">Shop apparel →</a><div class="btnrow"><a class="btn btn-s" href="https://helloskip.com/b/big-starz-media" target="_blank" rel="noopener">Visit</a><button class="btn btn-line btn-s" onclick="interest(this)">Get Updates</button><button class="btn btn-line btn-s" onclick="sharePage()">Share</button></div></article>
+<article class="bcard"><p class="kick">Beauty & wellness</p><h3>Da Glow Up Beauty</h3><p>1,214 live beauty products in the Wix store.</p><a class="tlink" href="#join">Shop beauty →</a><div class="btnrow"><a class="btn btn-s" href="https://helloskip.com/b/big-starz-media" target="_blank" rel="noopener">Visit</a><button class="btn btn-line btn-s" onclick="interest(this)">Get Updates</button><button class="btn btn-line btn-s" onclick="sharePage()">Share</button></div></article>
+<article class="bcard"><p class="kick">Education</p><h3>Unleash Your Star Academy</h3><p>Star Academy tracks and sermon courses. $40,000 / year program.</p><a class="tlink" href="#join">Explore the Academy →</a><div class="btnrow"><a class="btn btn-s" href="https://helloskip.com/b/big-starz-media" target="_blank" rel="noopener">Visit</a><button class="btn btn-line btn-s" onclick="interest(this)">Get Updates</button><button class="btn btn-line btn-s" onclick="sharePage()">Share</button></div></article>
+<article class="bcard"><p class="kick">Sessions & readings</p><h3>Starz Naked Tarot</h3><p>Private spiritual advising and tarot sessions, 250+ sessions given.</p><a class="tlink" href="#join">Book a session →</a><div class="btnrow"><a class="btn btn-s" href="https://helloskip.com/b/big-starz-media" target="_blank" rel="noopener">Visit</a><button class="btn btn-line btn-s" onclick="interest(this)">Get Updates</button><button class="btn btn-line btn-s" onclick="sharePage()">Share</button></div></article>
+<article class="bcard"><p class="kick">Research institute</p><h3>Parapsychology of Jesus Christ</h3><p>Books, research and the Prince Hall Parapsychological Research Institute.</p><a class="tlink" href="#join">Read the research →</a><div class="btnrow"><a class="btn btn-s" href="https://helloskip.com/b/big-starz-media" target="_blank" rel="noopener">Visit</a><button class="btn btn-line btn-s" onclick="interest(this)">Get Updates</button><button class="btn btn-line btn-s" onclick="sharePage()">Share</button></div></article>
+<article class="bcard"><p class="kick">AI services</p><h3>Q Empire Automation</h3><p>Automation systems for businesses that want their operations run for them.</p><a class="tlink" href="#join">Request a consultation →</a><div class="btnrow"><a class="btn btn-s" href="https://helloskip.com/b/big-starz-media" target="_blank" rel="noopener">Visit</a><button class="btn btn-line btn-s" onclick="interest(this)">Get Updates</button><button class="btn btn-line btn-s" onclick="sharePage()">Share</button></div></article>
+<article class="bcard"><p class="kick">Land & development</p><h3>Starz Land CDC</h3><p>Starz Land and the Stars Sanctuary Resort, Mohave County, Arizona.</p><a class="tlink" href="#join">Investor information →</a><div class="btnrow"><a class="btn btn-s" href="https://helloskip.com/b/big-starz-media" target="_blank" rel="noopener">Visit</a><button class="btn btn-line btn-s" onclick="interest(this)">Get Updates</button><button class="btn btn-line btn-s" onclick="sharePage()">Share</button></div></article></div></section>
 
 <section id="shop"><p class="kick">The Bookstore</p><h2>Books by Archangel Michelle — $100 each</h2>
 <p class="lede">Every book and audiobook is $100, everywhere, no exceptions. Buying takes you to the verified store page for that title.</p>
-<div class="grid"><article class="book"><p class="kick">Book · $100</p><h3>If I Was President of the United States</h3><p>Her plan for the country, in her own voice.</p><a class="btn btn-sm" href="https://shop.beacons.ai/starznakedtarot/baa54e55-71b3-4ac4-85b2-3070814f0ca4" target="_blank" rel="noopener">Buy — $100</a></article>
-<article class="book"><p class="kick">Book · $100</p><h3>The Book of the Unmaking</h3><p>A new world bible — prophecy and the unmaking of the old sky.</p><a class="btn btn-sm" href="https://shop.beacons.ai/starznakedtarot/baa54e55-71b3-4ac4-85b2-3070814f0ca4" target="_blank" rel="noopener">Buy — $100</a></article>
-<article class="book"><p class="kick">Book · $100</p><h3>Lost Mermaids of Atlantis</h3><p>For the girls and boys who felt alone — a story of the sea.</p><a class="btn btn-sm" href="https://shop.beacons.ai/starznakedtarot/baa54e55-71b3-4ac4-85b2-3070814f0ca4" target="_blank" rel="noopener">Buy — $100</a></article>
-<article class="book"><p class="kick">Book · $100</p><h3>The Chained Islands — Vol. 2, Bram Sails</h3><p>Chains breaking at the prow. The bold new cover edition.</p><a class="btn btn-sm" href="https://selar.com/9n7p741121" target="_blank" rel="noopener">Buy — $100</a></article></div>
+<div class="grid"><article class="book"><p class="kick">Book · $100</p><h3>If I Was President of the United States</h3><p>Her plan for the country, in her own voice.</p><a class="btn btn-sm" href="https://shop.beacons.ai/starznakedtarot/baa54e55-71b3-4ac4-85b2-3070814f0ca4" target="_blank" rel="noopener">Buy — $100</a><div class="btnrow"><button class="btn btn-line btn-s" onclick="addList(this)">+ My Reading List</button><button class="btn btn-line btn-s" onclick="sharePage()">Share</button></div></article>
+<article class="book"><p class="kick">Book · $100</p><h3>The Book of the Unmaking</h3><p>A new world bible — prophecy and the unmaking of the old sky.</p><a class="btn btn-sm" href="https://shop.beacons.ai/starznakedtarot/baa54e55-71b3-4ac4-85b2-3070814f0ca4" target="_blank" rel="noopener">Buy — $100</a><div class="btnrow"><button class="btn btn-line btn-s" onclick="addList(this)">+ My Reading List</button><button class="btn btn-line btn-s" onclick="sharePage()">Share</button></div></article>
+<article class="book"><p class="kick">Book · $100</p><h3>Lost Mermaids of Atlantis</h3><p>For the girls and boys who felt alone — a story of the sea.</p><a class="btn btn-sm" href="https://shop.beacons.ai/starznakedtarot/baa54e55-71b3-4ac4-85b2-3070814f0ca4" target="_blank" rel="noopener">Buy — $100</a><div class="btnrow"><button class="btn btn-line btn-s" onclick="addList(this)">+ My Reading List</button><button class="btn btn-line btn-s" onclick="sharePage()">Share</button></div></article>
+<article class="book"><p class="kick">Book · $100</p><h3>The Chained Islands — Vol. 2, Bram Sails</h3><p>Chains breaking at the prow. The bold new cover edition.</p><a class="btn btn-sm" href="https://selar.com/9n7p741121" target="_blank" rel="noopener">Buy — $100</a><div class="btnrow"><button class="btn btn-line btn-s" onclick="addList(this)">+ My Reading List</button><button class="btn btn-line btn-s" onclick="sharePage()">Share</button></div></article></div>
 <div id="slidebox"><p class="kick">Featured This Week</p><h3 id="slidetitle"></h3><p id="slidedesc" style="color:var(--mut)"></p></div></section>
 
 <section id="services"><p class="kick">Services &amp; Pricing</p><h2>Work with Michelle</h2>
 <table><tr><th>Service</th><th>What you receive</th><th>Terms</th></tr>
-<tr><td><b>Private Session — Starz Naked Tarot</b></td><td>One-to-one spiritual advising and reading with Archangel Michelle. 250+ sessions given.</td><td>By application — join the list and choose Customer</td></tr>
+<tr><td><b>Private Session — Starz Naked Tarot</b></td><td>One-to-one spiritual advising and reading with Archangel Michelle. 250+ sessions given.</td><td>By application <button class="btn btn-line btn-s" onclick="goJoin('Customer')">Apply</button></td></tr>
 <tr><td><b>Unleash Your Star Academy</b></td><td>The full Star Academy program: three tracks, sermon courses, and the Starz AI Money School.</td><td>$40,000 / year</td></tr>
 <tr><td><b>Books &amp; Audiobooks</b></td><td>Any title in the bookstore, print of the word and the work.</td><td>$100 each</td></tr>
-<tr><td><b>Q Empire Automation</b></td><td>AI automation systems designed and run for your business.</td><td>By consultation — join the list</td></tr>
+<tr><td><b>Q Empire Automation</b></td><td>AI automation systems designed and run for your business.</td><td>By consultation <button class="btn btn-line btn-s" onclick="goJoin('Customer')">Request</button></td></tr>
 <tr><td><b>Speaking &amp; Media</b></td><td>Podcast, interviews and appearances through Big Starz Media.</td><td>By invitation — email below</td></tr></table></section>
 
 <section id="invest"><p class="kick">For Investors &amp; Partners</p><h2>Starz Land &amp; the Big Starz portfolio</h2>
@@ -90,51 +106,69 @@ footer{margin-top:70px;border-top:1px solid var(--line);padding:38px 20px;text-a
 
 <section id="spaces"><p class="kick">The Full Index</p><h2>All public spaces — searchable</h2>
 <input id="q" placeholder="Search the index — try academy, land, tarot, money…" oninput="findSpaces()"><p id="showing" style="color:var(--mut)"></p>
-<div class="grid"><article class="pcard space" data-name="10 ways to a million dollars"><h3>10 Ways to a Million Dollars</h3><p>Money &amp; Business</p></article>
-<article class="pcard space" data-name="a hug for eugene"><h3>A Hug for Eugene</h3><p>Community</p></article>
-<article class="pcard space" data-name="a note for eugene"><h3>A Note for Eugene</h3><p>Community</p></article>
-<article class="pcard space" data-name="a page for dorothy"><h3>A Page for Dorothy</h3><p>Community</p></article>
-<article class="pcard space" data-name="ai millionaires playbook"><h3>AI Millionaires Playbook</h3><p>Money &amp; Business</p></article>
-<article class="pcard space" data-name="airbnb investor plan"><h3>Airbnb Investor Plan</h3><p>Money &amp; Business</p></article>
-<article class="pcard space" data-name="big starz media — ai record label"><h3>Big Starz Media — AI Record Label</h3><p>Music &amp; Media</p></article>
-<article class="pcard space" data-name="big starz media funding tracker"><h3>Big Starz Media Funding Tracker</h3><p>Money &amp; Business</p></article>
-<article class="pcard space" data-name="billionaire earth angels"><h3>Billionaire Earth Angels</h3><p>Community</p></article>
-<article class="pcard space" data-name="biotech lab"><h3>BioTech Lab</h3><p>Research</p></article>
-<article class="pcard space" data-name="controlled by the shapeshifter"><h3>Controlled by the Shapeshifter</h3><p>Books &amp; Stories</p></article>
-<article class="pcard space" data-name="dorothy&#x27;s place"><h3>Dorothy&#x27;s Place</h3><p>Community</p></article>
-<article class="pcard space" data-name="navajo vision"><h3>Navajo Vision</h3><p>Land &amp; Nations</p></article>
-<article class="pcard space" data-name="earth guardians fund"><h3>Earth Guardians Fund</h3><p>Land &amp; Nations</p></article>
-<article class="pcard space" data-name="faceless ai traffic playbook"><h3>Faceless AI Traffic Playbook</h3><p>Money &amp; Business</p></article>
-<article class="pcard space" data-name="for eugene — apps that are done"><h3>For Eugene — Apps That Are Done</h3><p>Community</p></article>
-<article class="pcard space" data-name="foster trafficked survivors education petition"><h3>Foster Trafficked Survivors Education Petition</h3><p>Justice &amp; Rights</p></article>
-<article class="pcard space" data-name="hopi navajo rebuild"><h3>Hopi Navajo Rebuild</h3><p>Land &amp; Nations</p></article>
-<article class="pcard space" data-name="island children trafficking awareness"><h3>Island Children Trafficking Awareness</h3><p>Justice &amp; Rights</p></article>
-<article class="pcard space" data-name="jason lee - star academy welcome"><h3>Jason Lee - Star Academy Welcome</h3><p>Academy</p></article>
-<article class="pcard space" data-name="michelle artwork gallery — 100 images"><h3>Michelle Artwork Gallery — 100 Images</h3><p>Art</p></article>
-<article class="pcard space" data-name="michelle mcbean books — bookstore"><h3>Michelle McBean Books — Bookstore</h3><p>Books &amp; Stories</p></article>
-<article class="pcard space" data-name="michelle mcbean connect hub"><h3>Michelle McBean Connect Hub</h3><p>Home</p></article>
-<article class="pcard space" data-name="native hawaiian and navajo trafficking patterns — research findings"><h3>Native Hawaiian and Navajo Trafficking Patterns — Research Findings</h3><p>Research</p></article>
-<article class="pcard space" data-name="make navajo nation great again"><h3>Make Navajo Nation Great Again</h3><p>Land &amp; Nations</p></article>
-<article class="pcard space" data-name="navajo justice"><h3>Navajo Justice</h3><p>Justice &amp; Rights</p></article>
-<article class="pcard space" data-name="new money routes"><h3>New Money Routes</h3><p>Money &amp; Business</p></article>
-<article class="pcard space" data-name="prince haul intelligence — parapsychology of jesus christ"><h3>Prince Haul Intelligence — Parapsychology of Jesus Christ</h3><p>Research</p></article>
-<article class="pcard space" data-name="protect our people"><h3>Protect Our People</h3><p>Justice &amp; Rights</p></article>
-<article class="pcard space" data-name="rights law library"><h3>Rights Law Library</h3><p>Justice &amp; Rights</p></article>
-<article class="pcard space" data-name="shop and support michelle — apparel &amp; beauty"><h3>Shop and Support Michelle — Apparel &amp; Beauty</h3><p>Shop</p></article>
-<article class="pcard space" data-name="star academy - archangel michael for all"><h3>Star Academy - Archangel Michael for All</h3><p>Academy</p></article>
-<article class="pcard space" data-name="star academy - bratz style for women"><h3>Star Academy - Bratz Style for Women</h3><p>Academy</p></article>
-<article class="pcard space" data-name="star academy - superman style for men"><h3>Star Academy - Superman Style for Men</h3><p>Academy</p></article>
-<article class="pcard space" data-name="stars resort land routes"><h3>Stars Resort Land Routes</h3><p>Land &amp; Nations</p></article>
-<article class="pcard space" data-name="stars sanctuary resort — site plan"><h3>Stars Sanctuary Resort — Site Plan</h3><p>Land &amp; Nations</p></article>
-<article class="pcard space" data-name="starz ai money school"><h3>Starz AI Money School</h3><p>Academy</p></article>
-<article class="pcard space" data-name="starz bulletin"><h3>Starz Bulletin</h3><p>Music &amp; Media</p></article>
-<article class="pcard space" data-name="starz land + stars sanctuary resort"><h3>Starz Land + Stars Sanctuary Resort</h3><p>Land &amp; Nations</p></article>
-<article class="pcard space" data-name="starz land — the 100"><h3>Starz Land — The 100</h3><p>Land &amp; Nations</p></article>
-<article class="pcard space" data-name="survivors justice — contact michelle mcbean"><h3>Survivors Justice — Contact Michelle McBean</h3><p>Justice &amp; Rights</p></article>
-<article class="pcard space" data-name="the land of the starz — developer plan"><h3>The Land of the Starz — Developer Plan</h3><p>Land &amp; Nations</p></article>
-<article class="pcard space" data-name="unleash your star academy"><h3>Unleash Your Star Academy</h3><p>Academy</p></article>
-<article class="pcard space" data-name="what&#x27;s trending on facebook and instagram"><h3>What&#x27;s Trending on Facebook and Instagram</h3><p>Music &amp; Media</p></article></div></section>
+<div class="grid"><article class="pcard space" data-name="10 ways to a million dollars"><h3>10 Ways to a Million Dollars</h3><p>Money &amp; Business</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="a hug for eugene"><h3>A Hug for Eugene</h3><p>Community</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="a note for eugene"><h3>A Note for Eugene</h3><p>Community</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="a page for dorothy"><h3>A Page for Dorothy</h3><p>Community</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="ai millionaires playbook"><h3>AI Millionaires Playbook</h3><p>Money &amp; Business</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="airbnb investor plan"><h3>Airbnb Investor Plan</h3><p>Money &amp; Business</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="big starz media — ai record label"><h3>Big Starz Media — AI Record Label</h3><p>Music &amp; Media</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="big starz media funding tracker"><h3>Big Starz Media Funding Tracker</h3><p>Money &amp; Business</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="billionaire earth angels"><h3>Billionaire Earth Angels</h3><p>Community</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="biotech lab"><h3>BioTech Lab</h3><p>Research</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="controlled by the shapeshifter"><h3>Controlled by the Shapeshifter</h3><p>Books &amp; Stories</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="dorothy&#x27;s place"><h3>Dorothy&#x27;s Place</h3><p>Community</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="navajo vision"><h3>Navajo Vision</h3><p>Land &amp; Nations</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="earth guardians fund"><h3>Earth Guardians Fund</h3><p>Land &amp; Nations</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="faceless ai traffic playbook"><h3>Faceless AI Traffic Playbook</h3><p>Money &amp; Business</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="for eugene — apps that are done"><h3>For Eugene — Apps That Are Done</h3><p>Community</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="foster trafficked survivors education petition"><h3>Foster Trafficked Survivors Education Petition</h3><p>Justice &amp; Rights</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="hopi navajo rebuild"><h3>Hopi Navajo Rebuild</h3><p>Land &amp; Nations</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="island children trafficking awareness"><h3>Island Children Trafficking Awareness</h3><p>Justice &amp; Rights</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="jason lee - star academy welcome"><h3>Jason Lee - Star Academy Welcome</h3><p>Academy</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="michelle artwork gallery — 100 images"><h3>Michelle Artwork Gallery — 100 Images</h3><p>Art</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="michelle mcbean books — bookstore"><h3>Michelle McBean Books — Bookstore</h3><p>Books &amp; Stories</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="michelle mcbean connect hub"><h3>Michelle McBean Connect Hub</h3><p>Home</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="native hawaiian and navajo trafficking patterns — research findings"><h3>Native Hawaiian and Navajo Trafficking Patterns — Research Findings</h3><p>Research</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="make navajo nation great again"><h3>Make Navajo Nation Great Again</h3><p>Land &amp; Nations</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="navajo justice"><h3>Navajo Justice</h3><p>Justice &amp; Rights</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="new money routes"><h3>New Money Routes</h3><p>Money &amp; Business</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="prince haul intelligence — parapsychology of jesus christ"><h3>Prince Haul Intelligence — Parapsychology of Jesus Christ</h3><p>Research</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="protect our people"><h3>Protect Our People</h3><p>Justice &amp; Rights</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="rights law library"><h3>Rights Law Library</h3><p>Justice &amp; Rights</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="shop and support michelle — apparel &amp; beauty"><h3>Shop and Support Michelle — Apparel &amp; Beauty</h3><p>Shop</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="star academy - archangel michael for all"><h3>Star Academy - Archangel Michael for All</h3><p>Academy</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="star academy - bratz style for women"><h3>Star Academy - Bratz Style for Women</h3><p>Academy</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="star academy - superman style for men"><h3>Star Academy - Superman Style for Men</h3><p>Academy</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="stars resort land routes"><h3>Stars Resort Land Routes</h3><p>Land &amp; Nations</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="stars sanctuary resort — site plan"><h3>Stars Sanctuary Resort — Site Plan</h3><p>Land &amp; Nations</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="starz ai money school"><h3>Starz AI Money School</h3><p>Academy</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="starz bulletin"><h3>Starz Bulletin</h3><p>Music &amp; Media</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="starz land + stars sanctuary resort"><h3>Starz Land + Stars Sanctuary Resort</h3><p>Land &amp; Nations</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="starz land — the 100"><h3>Starz Land — The 100</h3><p>Land &amp; Nations</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="survivors justice — contact michelle mcbean"><h3>Survivors Justice — Contact Michelle McBean</h3><p>Justice &amp; Rights</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="the land of the starz — developer plan"><h3>The Land of the Starz — Developer Plan</h3><p>Land &amp; Nations</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="unleash your star academy"><h3>Unleash Your Star Academy</h3><p>Academy</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article>
+<article class="pcard space" data-name="what&#x27;s trending on facebook and instagram"><h3>What&#x27;s Trending on Facebook and Instagram</h3><p>Music &amp; Media</p><div class="btnrow"><button class="btn btn-s" onclick="openSpace(this)">Open</button></div></article></div></section>
 
+
+<section id="quiz"><p class="kick">Interactive</p><h2>Find your door — a 20-second quiz</h2>
+<p class="lede">Answer one question and the hub routes you to the right business, with its buttons.</p>
+<div id="quizbox" class="joinbox">
+<p><b>What brought you here today?</b></p>
+<button class="btn quizopt" onclick="quizGo('shop')">I want to shop — books, apparel, beauty</button>
+<button class="btn quizopt" onclick="quizGo('learn')">I want to learn — Academy and courses</button>
+<button class="btn quizopt" onclick="quizGo('invest')">I want to invest — Starz Land and the portfolio</button>
+<button class="btn quizopt" onclick="quizGo('heal')">I want a session — readings and guidance</button>
+<p id="quizout" class="msg"></p><div id="quizbtns" class="btnrow"></div></div>
+<h2 style="margin-top:44px">The public poll</h2>
+<p class="lede">What should Michelle build next? Tap one — the bars move.</p>
+<div class="joinbox">
+<button class="btn btn-line" onclick="vote(0)">New book</button> <button class="btn btn-line" onclick="vote(1)">New apparel drop</button> <button class="btn btn-line" onclick="vote(2)">Live podcast season</button> <button class="btn btn-line" onclick="vote(3)">Starz Land update</button>
+<div class="bar"><i id="b0"></i></div><div class="bar"><i id="b1"></i></div><div class="bar"><i id="b2"></i></div><div class="bar"><i id="b3"></i></div>
+<p id="pollout" class="msg"></p></div>
+<p style="margin-top:18px">Your reading list: <span id="listcount" class="chip">0 books</span> <button class="btn btn-line btn-s" onclick="sharePage()">Share this hub</button> <button class="btn btn-line btn-s" onclick="copyLink()">Copy hub link</button> <span id="copied" class="msg"></span></p>
+</section>
 <section id="play"><p class="kick">A Moment of Play</p><h2>Draw your Star Card</h2>
 <p class="lede">One tradition of this house: nobody leaves without a word. Tap the card.</p>
 <div class="starcard" onclick="draw()"><div style="font-size:40px;color:var(--gold)">★</div><h3 id="cardtitle" class="serif">Tap to draw</h3><p id="cardtext" style="color:var(--mut)">Your card is waiting.</p></div></section>
@@ -159,6 +193,11 @@ Payments: Cash App $StarzNakedTarot · $millionairemichelle3 · Chime $sashastar
 <p class="lede">Facebook · Instagram · YouTube · Spotify · Skip · Shopify · Wix · Gumroad · Cloudflare · GitHub Pages · WordPress · Blogger — plus the AI tools on the main hub: Space Finder, Matchmaker, Book Finder, Hierophant Helper, Pitch Writer and Newsletter Personalizer.</p></section>
 
 <footer>© Archangel Michelle McBean · Big Starz Media · Prince Hall Parapsychological Research Institute<br>Lake Havasu City, Arizona · This is the Cloudflare / GitHub Pages business edition of the All Spaces Public Hub.</footer>
+
+<div class="modal" id="spacemodal"><div class="mbox"><h3 id="mname"></h3><p id="mcat" style="color:var(--mut)"></p>
+<p style="color:var(--mut)">This space lives in Archangel Michelle's Muse house. The public doors for it are below — join the list for its updates, shop the books, or visit the investor profile.</p>
+<div class="btnrow"><button class="btn btn-s" onclick="goJoin('Customer')">Join the List</button><a class="btn btn-line btn-s" href="#shop">Shop Books</a><a class="btn btn-line btn-s" href="https://helloskip.com/b/big-starz-media" target="_blank" rel="noopener">Skip Profile</a><button class="btn btn-line btn-s" onclick="closeSpace()">Close</button></div></div></div>
+<div class="dock"><a href="#join" class="main">Join the List</a><a href="#shop">Shop $100 Books</a><a href="#services">Book a Session</a><a href="#quiz">Quiz</a><a href="#play">Star Card</a></div>
 <button id="topbtn" onclick="scrollTo({top:0,behavior:'smooth'})">★</button>
 <script>
 const API="https://all-spaces-hub.michellemcbean.workers.dev/join";
@@ -177,4 +216,15 @@ let io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target
 // join
 async function joinList(){let e=document.getElementById('email').value.trim(),k=document.getElementById('kind').value,n=document.getElementById('name').value.trim();let o=document.getElementById('joinout');if(!e.includes('@')){o.textContent='Please enter a valid email address.';return}try{let r=await fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:e,kind:k,name:n,source:location.hostname})});let j=await r.json();o.textContent=j.ok?("Welcome to the house — you are on the list as "+(k==='Investor'?'an investor':'a customer')+". The next Hierophant's Message will find you."):'Something went wrong — please try again.'}catch(err){o.textContent='The list could not be reached just now — please try again in a moment.'}}
 findSpaces();
+
+// v4 buttons & interactivity
+function interest(btn){var card=btn.closest('article');var name=card.querySelector('h3').textContent;goJoin('Customer');document.getElementById('joinout').textContent='Interest noted for '+name+' — complete your signup below and you are on its list.'}
+function goJoin(k){document.getElementById('kind').value=k;document.getElementById('join').scrollIntoView({behavior:'smooth'})}
+function sharePage(){if(navigator.share){navigator.share({title:document.title,url:location.href})}else{copyLink()}}
+function copyLink(){navigator.clipboard&&navigator.clipboard.writeText(location.href);document.getElementById('copied').textContent='Link copied.'}
+var myList=0;function addList(btn){myList++;document.getElementById('listcount').textContent=myList+(myList==1?' book':' books');btn.textContent='Added ✓';btn.disabled=true}
+function openSpace(btn){var card=btn.closest('article');document.getElementById('mname').textContent=card.querySelector('h3').textContent;document.getElementById('mcat').textContent=card.querySelector('p').textContent;document.getElementById('spacemodal').classList.add('open')}
+function closeSpace(){document.getElementById('spacemodal').classList.remove('open')}
+function quizGo(k){var map={shop:['Big Starz Apparel + Da Glow Up Beauty + the Bookstore','Time to shop. Your doors:','#shop'],learn:['Unleash Your Star Academy','Your door is the Academy — $40,000 / year, three Star tracks.','#services'],invest:['Starz Land CDC','Your door is the investor section — read it, then join as an Investor.','#invest'],heal:['Starz Naked Tarot','Your door is a private session — apply through Services.','#services']};var m=map[k];document.getElementById('quizout').textContent=m[1];document.getElementById('quizbtns').innerHTML='<a class="btn btn-s" href="'+m[2]+'">Go to '+m[0]+'</a> <button class="btn btn-line btn-s" onclick="goJoin(''+(k=='invest'?'Investor':'Customer')+'')">Join the List</button>'}
+var votes=[0,0,0,0];function vote(i){votes[i]++;var t=votes.reduce(function(a,b){return a+b},0);votes.forEach(function(v,j){document.getElementById('b'+j).style.width=(v/t*100)+'%' });document.getElementById('pollout').textContent='Vote counted — '+t+' tap'+(t>1?'s':'')+' so far on this device. Join the list below to hear the result in the newsletter.'}
 </script></body></html>
